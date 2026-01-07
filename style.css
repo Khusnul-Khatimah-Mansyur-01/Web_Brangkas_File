@@ -1,0 +1,109 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #dfe9f3, #ffffff);
+    padding: 40px;
+}
+
+.main-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* GRID 2 KOLOM */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ICON CHIP */
+.icon {
+    margin-bottom: 15px;
+}
+
+.icon svg {
+    filter: drop-shadow(0 3px 6px rgba(0,0,0,0.15));
+}
+
+/* JUDUL CARD */
+.card h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    border-left: 5px solid #007bff;
+    padding-left: 10px;
+    color: #222;
+    text-align: left;
+}
+
+/* LABEL */
+.label-title {
+    display: block;
+    margin-top: 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #555;
+}
+
+/* INPUT */
+input[type="file"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+input[type="file"]:hover,
+input[type="password"]:focus {
+    border-color: #007bff;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 18px;
+    background: #007bff;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #005fcc;
+    transform: scale(1.03);
+}
+
+/* RESPONSIVE (MOBILE) */
+@media (max-width: 700px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}

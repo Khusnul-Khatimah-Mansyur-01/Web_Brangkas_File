@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Brankas File Digital</title>
+    <link rel="stylesheet" href="style.css?v=22">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<h1 class="main-title">🔐 Brankas File Digital</h1>
+
+<div class="grid-container">
+
+    <!-- CARD ENKRIPSI -->
+    <div class="card">
+
+        <!-- IKON CHIP ENKRIPSI -->
+        <div class="icon">
+            <svg width="100" height="100" viewBox="0 0 120 120">
+                <rect x="20" y="20" width="80" height="80" rx="12" fill="#0ad4c6" stroke="white" stroke-width="4"/>
+                <rect x="45" y="45" width="30" height="30" rx="6" fill="white"/>
+
+                <!-- PIN KIRI -->
+                <rect x="10" y="35" width="10" height="10" rx="2" fill="#0ad4c6"/>
+                <rect x="10" y="55" width="10" height="10" rx="2" fill="#0ad4c6"/>
+                <rect x="10" y="75" width="10" height="10" rx="2" fill="#0ad4c6"/>
+
+                <!-- PIN KANAN -->
+                <rect x="100" y="35" width="10" height="10" rx="2" fill="#0ad4c6"/>
+                <rect x="100" y="55" width="10" height="10" rx="2" fill="#0ad4c6"/>
+                <rect x="100" y="75" width="10" height="10" rx="2" fill="#0ad4c6"/>
+
+                <!-- PIN ATAS -->
+                <rect x="35" y="10" width="10" height="10" rx="2" fill="#0ad4c6"/>
+                <rect x="55" y="10" width="10" height="10" rx="2" fill="#0ad4c6"/>
+                <rect x="75" y="10" width="10" height="10" rx="2" fill="#0ad4c6"/>
+
+                <!-- PIN BAWAH -->
+                <rect x="35" y="100" width="10" height="10" rx="2" fill="#0ad4c6"/>
+                <rect x="55" y="100" width="10" height="10" rx="2" fill="#0ad4c6"/>
+                <rect x="75" y="100" width="10" height="10" rx="2" fill="#0ad4c6"/>
+            </svg>
+        </div>
+
+        <h2>🔒 Enkripsi File</h2>
+
+        <label class="label-title">Pilih File</label>
+        <input type="file" id="fileEncrypt">
+
+        <label class="label-title">Password</label>
+        <input type="password" id="passwordEncrypt" placeholder="Masukkan password">
+
+        <button onclick="encryptFile()">Enkripsi File</button>
+    </div>
+
+    <!-- CARD DEKRIPSI -->
+    <div class="card">
+
+        <!-- IKON CHIP DESKRIPSI -->
+        <div class="icon">
+            <svg width="100" height="100" viewBox="0 0 120 120">
+                <rect x="20" y="20" width="80" height="80" rx="12" fill="#b347ff" stroke="white" stroke-width="4"/>
+                <rect x="45" y="45" width="30" height="30" rx="6" fill="white"/>
+
+                <rect x="10" y="35" width="10" height="10" rx="2" fill="#b347ff"/>
+                <rect x="10" y="55" width="10" height="10" rx="2" fill="#b347ff"/>
+                <rect x="10" y="75" width="10" height="10" rx="2" fill="#b347ff"/>
+
+                <rect x="100" y="35" width="10" height="10" rx="2" fill="#b347ff"/>
+                <rect x="100" y="55" width="10" height="10" rx="2" fill="#b347ff"/>
+                <rect x="100" y="75" width="10" height="10" rx="2" fill="#b347ff"/>
+
+                <rect x="35" y="10" width="10" height="10" rx="2" fill="#b347ff"/>
+                <rect x="55" y="10" width="10" height="10" rx="2" fill="#b347ff"/>
+                <rect x="75" y="10" width="10" height="10" rx="2" fill="#b347ff"/>
+
+                <rect x="35" y="100" width="10" height="10" rx="2" fill="#b347ff"/>
+                <rect x="55" y="100" width="10" height="10" rx="2" fill="#b347ff"/>
+                <rect x="75" y="100" width="10" height="10" rx="2" fill="#b347ff"/>
+            </svg>
+        </div>
+
+        <h2>🔓 Dekripsi File</h2>
+
+        <label class="label-title">File Enkripsi (.enc)</label>
+        <input type="file" id="fileDecrypt">
+
+        <label class="label-title">Password</label>
+        <input type="password" id="passwordDecrypt" placeholder="Masukkan password">
+
+        <button onclick="decryptFile()">Dekripsi File</button>
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
